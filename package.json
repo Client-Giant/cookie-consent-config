@@ -1,6 +1,6 @@
 {
   "name": "@client-giant/cookie-consent-config",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Shared configuration for Vanilla Cookie Consent Module",
   "main": "cookie-consent-configuration.js",
   "types": "cookie-consent-configuration.d.ts",
