@@ -1,16 +1,26 @@
 {
-  "name": "clientgiant-cookie-consent-config",
+  "name": "@client-giant/cookie-consent-config",
   "version": "1.0.11",
   "description": "Shared configuration for Vanilla Cookie Consent Module",
   "main": "cookie-consent-configuration.js",
   "types": "cookie-consent-configuration.d.ts",
-  "scripts": {},
+  "files": [
+    "cookie-consent-configuration.js",
+    "cookie-consent-configuration.d.ts"
+  ],
+  "scripts": {
+    "test": "node -e \"if (!require('./cookie-consent-configuration.js').cookieConsentConfig) process.exit(1)\""
+  },
   "repository": {
     "type": "git",
-    "url": "github.com:Client-Giant/cookie-consent-config.git"
+    "url": "git+https://github.com/Client-Giant/cookie-consent-config.git"
   },
+  "homepage": "https://github.com/Client-Giant/cookie-consent-config",
   "author": "Matt Cairns (matt@clientgiant.com)",
   "license": "ISC",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "devDependencies": {
     "vanilla-cookieconsent": "^3.0.1"
   }
