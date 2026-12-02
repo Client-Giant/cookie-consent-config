@@ -1,0 +1,30 @@
+name: Test
+
+# Build-and-version runs the tests only after merge, just before publishing.
+# This runs them on every PR so a failure blocks the merge, not the release.
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install dependencies
+        run: npm install
+
+      # Checks the config module loads and exports cookieConsentConfig
+      - name: Run tests
+        run: npm test
